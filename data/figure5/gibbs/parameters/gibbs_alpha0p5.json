@@ -1,0 +1,63 @@
+{
+  "case_id": "gibbs_alpha0p5",
+  "figure": 8,
+  "engine": "gibbs",
+  "kind": "gibbs",
+  "settings": {
+    "D": 100,
+    "K": 4,
+    "auxiliary_coupling": true,
+    "bath_compression": "polar",
+    "bath_layout": "parallel",
+    "checkpoint_stride": 10,
+    "collisions": 40,
+    "control_local_tolerance": 1e-10,
+    "device": "cuda",
+    "evolution_method": "gauge_tebd",
+    "infinite_temperature_control_collisions": 1,
+    "integrator": "exact_local",
+    "model": {
+      "J": 1.0,
+      "L": 40,
+      "alpha": 0.5,
+      "beta": 1.0,
+      "dt": 0.025,
+      "hx": 1.05,
+      "hz": 0.5,
+      "omega_max": 8.0,
+      "quadrature": 48,
+      "sigma": 0.6666666666666666,
+      "t_max": 2.0
+    },
+    "polar_cycles": 100,
+    "reference": {
+      "local_tolerance": 0.0001,
+      "variants": [
+        {
+          "D": 64,
+          "beta_step": 0.05
+        },
+        {
+          "D": 64,
+          "beta_step": 0.025
+        },
+        {
+          "D": 100,
+          "beta_step": 0.025
+        }
+      ]
+    },
+    "seeds": [
+      2718
+    ],
+    "uncoupled_control_collisions": 1,
+    "workspace_gib": 56,
+    "auxiliary_gauge": true
+  },
+  "completed_rounds": 40,
+  "original_requested_rounds": 40,
+  "history": null,
+  "companions": "all rounds",
+  "compression_plateau_relative": 0.001,
+  "compression_plateau_window": 5
+}

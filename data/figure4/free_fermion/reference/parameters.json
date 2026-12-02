@@ -1,0 +1,16 @@
+{
+  "L": 40,
+  "J": 1,
+  "alpha": 1,
+  "coupling": "majorana",
+  "initial_state": "neel",
+  "bath_reset": "vacuum",
+  "filter_a": 5,
+  "filter_b": 0.25,
+  "filter_delta_a": 1,
+  "filter_delta_b": 0.125,
+  "time_half_width": 2,
+  "tau": 0.05,
+  "rounds": 10,
+  "integrator": "ordered-bond Strang palindrome, same factors as LPDO"
+}

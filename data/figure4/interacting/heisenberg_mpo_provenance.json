@@ -1,0 +1,19 @@
+{
+  "snapshot_utc": "2026-10-18T05:47:45.268301+00:00",
+  "source_root": "External collaborator repository (not provided in this workspace)",
+  "source_commit": "a1a9ac522ae9d432a1e1377f3f69e39e954ea333",
+  "input_sha256": {
+    "data/mpo-L40-Jz0.1-chi64-mergedsdc.jsonl": "0d7c2fb9fa36ad3a758b327496abb9351dd0af645611ef7298910ae4ee4b8eea",
+    "data/mpo-L40-Jz0.1-chi128-mergedsdc.jsonl": "cd9776f96578ff68b19f4191b98e533f38181d94e5330a9ee6f3c92edd019c50",
+    "data/mpo-L40-Jz0.1-chi256-mergedsdc.jsonl": "7a5261db20bcef3569d6d1d4459c6d42ed2e275ba54bb1297f0b90e4bc7491ad",
+    "data/mpo-L40-Jz0.1-chi512-mergedsdc.jsonl": "eaa743cb173d702b44d589ae0332992281b26d9e9fce289fea630dd42f4fd10b",
+    "data/mpo-L40-Jz0.5-chi64-mergedsdc.jsonl": "c531747a86695cd08b8ca13fc3ad405fb377ab9b43a16be7939f5a6e8ed5513a",
+    "data/mpo-L40-Jz0.5-chi128-mergedsdc.jsonl": "74518a065999c32a83bfe10cf6175381451a17cdab33841229be15c53784f79a",
+    "data/mpo-L40-Jz0.5-chi256-mergedsdc.jsonl": "fc04a1954087372432defe173e996014c0d21fab779a7e221dfb14d696d4c342",
+    "data/mpo-L40-Jz0.5-chi512-mergedsdc.jsonl": "ce016f18c90a9893e955c08106074e9809ea602c6ecc256a71e1328b045cd82d",
+    "data/mpo-L40-Jz1-chi64-mergedsdc.jsonl": "5a02ae3df63a1f6d7ee9da2ab7f493ff3e000a6a8fe27fc34853dad23438014f",
+    "data/mpo-L40-Jz1-chi128-mergedsdc.jsonl": "870ffe0a497df4f278fb059f3c6ee752f654b021896d8ebaf30c68aeaeb1540e",
+    "data/mpo-L40-Jz1-chi256-mergedsdc.jsonl": "aef65a15f6bfd0f2c767497f2287ba21352179b6947965dbf04d2432500e98ef"
+  },
+  "source_code_included": false
+}

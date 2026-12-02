@@ -1,0 +1,6 @@
+{
+  "task1/run_gibbs_bath_l40.py": "f205d4c381595d96cf0e87f196a33f82918a46953d32ec0ce5ea146779f81885",
+  "task1/gibbs_bath_lpdo.py": "61cb6115d28b70549a6bb8050634b09404ccbdecd9866f498960058faec610dd",
+  "code_clean/lpdo/isometry_alternating_polar.py": "b1ffef03a98b31756568909140ebfee3aab54c879b9f62ab1855464292c40eaa",
+  "code_clean/lpdo/mpu_compression.py": "d55197323cb8be9930cee4e4bbdf9f4724caa0d603cb0125f63425c520fde6b6"
+}

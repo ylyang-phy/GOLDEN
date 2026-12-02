@@ -1,0 +1,9 @@
+{
+  "benchmark.py": "cf9da7add5d8dd3d56743f0dc6b96aeb262b4ee779a51e0bfad2f49dfeffa49e",
+  "matched.py": "197e5bd46283878053a7cd99c117428886fcf050c37fed2ec5240c553809b4dd",
+  "lpdo_sim/compression.py": "65d25c13b56eedd3be60342fe251642273ec70e6cab11c32352fdd0ee4173a50",
+  "lpdo_sim/_kernels/isometry_alternating_polar.py": "a90b5fb29efde631f207ded08487669a3dc3ee860f5be2e9ccb4249791e1d52d",
+  "lpdo_sim/_kernels/two_layer_candidate.py": "1629e13ba8738bb0eed2bea3a29956c88b10a6208fef8808361d052dc986b829",
+  "lpdo_sim/_kernels/causal_brickwall.py": "3b44048cac80833f173f5030e58e82a8265d1ca1bb2028f2417ac09b9bbfdfc5",
+  "lpdo_sim/_kernels/environment_cache.py": "cb87ed0bd84702e9af1a457b939f1cc8ebb31e675059fe844c1aa41b9f76e773"
+}

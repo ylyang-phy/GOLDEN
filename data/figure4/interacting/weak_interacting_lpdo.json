@@ -1,0 +1,500 @@
+{
+  "settings": {
+    "L": 40
+  },
+  "cases": [
+    {
+      "case_id": "Jz0.1_D50_K2",
+      "jz": 0.1,
+      "D": 50,
+      "K": 2,
+      "requested_rounds": 10,
+      "completed_channels": 20,
+      "completed_rounds": 10,
+      "complete": true,
+      "rounds": [
+        {
+          "round": 0,
+          "energy": -3.900000000000001,
+          "energy_density": -0.09750000000000002,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/initial.json"
+        },
+        {
+          "round": 1,
+          "energy": -42.30357917415051,
+          "energy_density": -1.0575894793537626,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/002_backward/postcompression.json"
+        },
+        {
+          "round": 2,
+          "energy": -48.848656751184556,
+          "energy_density": -1.221216418779614,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/004_backward/postcompression.json"
+        },
+        {
+          "round": 3,
+          "energy": -50.35391961459983,
+          "energy_density": -1.2588479903649958,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/006_backward/postcompression.json"
+        },
+        {
+          "round": 4,
+          "energy": -50.8347116842238,
+          "energy_density": -1.2708677921055949,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/008_backward/postcompression.json"
+        },
+        {
+          "round": 5,
+          "energy": -51.09111727638544,
+          "energy_density": -1.277277931909636,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/010_backward/postcompression.json"
+        },
+        {
+          "round": 6,
+          "energy": -51.26815231230123,
+          "energy_density": -1.281703807807531,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/012_backward/postcompression.json"
+        },
+        {
+          "round": 7,
+          "energy": -51.38163817170273,
+          "energy_density": -1.2845409542925683,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/014_backward/postcompression.json"
+        },
+        {
+          "round": 8,
+          "energy": -51.45913596733359,
+          "energy_density": -1.2864783991833397,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/016_backward/postcompression.json"
+        },
+        {
+          "round": 9,
+          "energy": -51.5327975931341,
+          "energy_density": -1.2883199398283525,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/018_backward/postcompression.json"
+        },
+        {
+          "round": 10,
+          "energy": -51.59002339663715,
+          "energy_density": -1.2897505849159288,
+          "source": "results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/020_backward/postcompression.json"
+        }
+      ],
+      "source_root": "workspace:results/cooling/xxz_Jz0p1/L40_D50_K2_ipd2_sequential_h2_coupled",
+      "compression_method": "ipd2_sequential_h2_coupled",
+      "method": {
+        "method": "ipd2_sequential_h2_coupled",
+        "h": 2,
+        "h_definition": "two sequential directional IPD rows",
+        "ipd_sweeps": 2,
+        "ipd_random_restarts": 0,
+        "intermediate_spatial_cap": "D",
+        "max_polar_passes": 200,
+        "plateau_relative": 1e-06,
+        "plateau_window": 5,
+        "target_tolerance": 1e-08,
+        "initialization": "IPD B, ordered full-space gates, and fixed local E",
+        "physical_source_case": "workspace:results/cooling/xxz_Jz0p1/L40_D100_K4",
+        "initial_state": "fresh original state; no K=4 trajectory reused",
+        "common_source": "workspace:results/compression/code/ipd2_sequential_coupled_gpu_20261025_v7_cycles200",
+        "source_snapshot": "workspace:results/cooling/xxz_Jz0p1/code/ipd2_sequential_gpu_20261025_v7_cycles200",
+        "figure": 6,
+        "pair_projection": "Hermitian retained subspace; SVD fallback for unresolved spectra",
+        "acceleration": "v6_fused_exact",
+        "optimization_objective_unchanged": true,
+        "memory_policy": {
+          "device_cache_gib": 8,
+          "host_cache_gib": 24,
+          "tile_gib": 2,
+          "device_headroom_gib": 2,
+          "host_headroom_gib": 16
+        },
+        "output_K": 2,
+        "compiled_execution_plans": true,
+        "live_memory_guards": true,
+        "output_D": 50,
+        "configuration_template": "workspace:results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled",
+        "batched_trials": true,
+        "analytic_ipd_chart": true,
+        "cycle_cap_updated_unix": 1792903654.6476285
+      }
+    },
+    {
+      "case_id": "Jz0.1_D100_K2",
+      "jz": 0.1,
+      "D": 100,
+      "K": 2,
+      "requested_rounds": 10,
+      "completed_channels": 20,
+      "completed_rounds": 10,
+      "complete": true,
+      "rounds": [
+        {
+          "round": 0,
+          "energy": -3.900000000000001,
+          "energy_density": -0.09750000000000002,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/initial.json"
+        },
+        {
+          "round": 1,
+          "energy": -43.80381762985932,
+          "energy_density": -1.095095440746483,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/002_backward/postcompression.json"
+        },
+        {
+          "round": 2,
+          "energy": -49.940836643180795,
+          "energy_density": -1.2485209160795199,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/004_backward/postcompression.json"
+        },
+        {
+          "round": 3,
+          "energy": -51.032337522404376,
+          "energy_density": -1.2758084380601094,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/006_backward/postcompression.json"
+        },
+        {
+          "round": 4,
+          "energy": -51.34215889338224,
+          "energy_density": -1.283553972334556,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/008_backward/postcompression.json"
+        },
+        {
+          "round": 5,
+          "energy": -51.46765633821153,
+          "energy_density": -1.2866914084552883,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/010_backward/postcompression.json"
+        },
+        {
+          "round": 6,
+          "energy": -51.5409428620407,
+          "energy_density": -1.2885235715510175,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/012_backward/postcompression.json"
+        },
+        {
+          "round": 7,
+          "energy": -51.59120670586964,
+          "energy_density": -1.2897801676467409,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/014_backward/postcompression.json"
+        },
+        {
+          "round": 8,
+          "energy": -51.631684711900924,
+          "energy_density": -1.290792117797523,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/016_backward/postcompression.json"
+        },
+        {
+          "round": 9,
+          "energy": -51.65712405337602,
+          "energy_density": -1.2914281013344007,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/018_backward/postcompression.json"
+        },
+        {
+          "round": 10,
+          "energy": -51.67295007805302,
+          "energy_density": -1.2918237519513256,
+          "source": "results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/020_backward/postcompression.json"
+        }
+      ],
+      "source_root": "workspace:results/cooling/xxz_Jz0p1/L40_D100_K2_ipd2_sequential_h2_coupled",
+      "compression_method": "ipd2_sequential_h2_coupled",
+      "method": {
+        "method": "ipd2_sequential_h2_coupled",
+        "h": 2,
+        "h_definition": "two sequential directional IPD rows",
+        "ipd_sweeps": 2,
+        "ipd_random_restarts": 0,
+        "intermediate_spatial_cap": "D",
+        "max_polar_passes": 200,
+        "plateau_relative": 1e-06,
+        "plateau_window": 5,
+        "target_tolerance": 1e-08,
+        "initialization": "IPD B, ordered full-space gates, and fixed local E",
+        "physical_source_case": "workspace:results/cooling/xxz_Jz0p1/L40_D100_K4",
+        "initial_state": "fresh original state; no K=4 trajectory reused",
+        "common_source": "workspace:results/compression/code/ipd2_sequential_coupled_gpu_20261025_v7_cycles200",
+        "source_snapshot": "workspace:results/cooling/xxz_Jz0p1/code/ipd2_sequential_gpu_20261025_v7_cycles200",
+        "figure": 6,
+        "pair_projection": "Hermitian retained subspace; SVD fallback for unresolved spectra",
+        "acceleration": "v6_fused_exact",
+        "optimization_objective_unchanged": true,
+        "memory_policy": {
+          "device_cache_gib": 8,
+          "host_cache_gib": 24,
+          "tile_gib": 2,
+          "device_headroom_gib": 2,
+          "host_headroom_gib": 16
+        },
+        "previous_campaign_case": "workspace:results/cooling/xxz_Jz0p1/L40_D100_K4_ipd2_sequential_h2_coupled",
+        "output_K": 2,
+        "compiled_execution_plans": true,
+        "live_memory_guards": true,
+        "batched_trials": true,
+        "analytic_ipd_chart": true,
+        "cycle_cap_updated_unix": 1792903654.7407024
+      }
+    },
+    {
+      "case_id": "Jz1_D50_K2",
+      "jz": 1.0,
+      "D": 50,
+      "K": 2,
+      "requested_rounds": 10,
+      "completed_channels": 20,
+      "completed_rounds": 10,
+      "complete": true,
+      "rounds": [
+        {
+          "round": 0,
+          "energy": -39.0,
+          "energy_density": -0.975,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/initial.json"
+        },
+        {
+          "round": 1,
+          "energy": -65.97475843375383,
+          "energy_density": -1.6493689608438458,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/002_backward/postcompression.json"
+        },
+        {
+          "round": 2,
+          "energy": -69.22332231501737,
+          "energy_density": -1.7305830578754342,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/004_backward/postcompression.json"
+        },
+        {
+          "round": 3,
+          "energy": -69.66497914824325,
+          "energy_density": -1.7416244787060813,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/006_backward/postcompression.json"
+        },
+        {
+          "round": 4,
+          "energy": -69.79798497732321,
+          "energy_density": -1.7449496244330802,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/008_backward/postcompression.json"
+        },
+        {
+          "round": 5,
+          "energy": -69.8686813115108,
+          "energy_density": -1.74671703278777,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/010_backward/postcompression.json"
+        },
+        {
+          "round": 6,
+          "energy": -69.90894979515954,
+          "energy_density": -1.7477237448789886,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/012_backward/postcompression.json"
+        },
+        {
+          "round": 7,
+          "energy": -69.93490346408703,
+          "energy_density": -1.7483725866021758,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/014_backward/postcompression.json"
+        },
+        {
+          "round": 8,
+          "energy": -69.94758568606424,
+          "energy_density": -1.748689642151606,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/016_backward/postcompression.json"
+        },
+        {
+          "round": 9,
+          "energy": -69.95643730922238,
+          "energy_density": -1.7489109327305594,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/018_backward/postcompression.json"
+        },
+        {
+          "round": 10,
+          "energy": -69.96217477790354,
+          "energy_density": -1.7490543694475886,
+          "source": "results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled/channels/020_backward/postcompression.json"
+        }
+      ],
+      "source_root": "workspace:results/cooling/xxz_Jz1/L40_D50_K2_ipd2_sequential_h2_coupled",
+      "compression_method": "ipd2_sequential_h2_coupled",
+      "method": {
+        "method": "ipd2_sequential_h2_coupled",
+        "h": 2,
+        "h_definition": "two sequential directional IPD rows",
+        "ipd_sweeps": 2,
+        "ipd_random_restarts": 0,
+        "intermediate_spatial_cap": "D",
+        "max_polar_passes": 200,
+        "plateau_relative": 1e-06,
+        "plateau_window": 5,
+        "target_tolerance": 1e-08,
+        "initialization": "IPD B, ordered full-space gates, and fixed local E",
+        "physical_source_case": "workspace:results/cooling/xxz_Jz1/L40_D100_K4",
+        "initial_state": "fresh original state; no K=4 trajectory reused",
+        "common_source": "workspace:results/compression/code/ipd2_sequential_coupled_gpu_20261025_v7_cycles200",
+        "source_snapshot": "workspace:results/cooling/xxz_Jz1/code/ipd2_sequential_gpu_20261025_v7_cycles200",
+        "figure": 6,
+        "pair_projection": "Hermitian retained subspace; SVD fallback for unresolved spectra",
+        "acceleration": "v6_fused_exact",
+        "optimization_objective_unchanged": true,
+        "memory_policy": {
+          "device_cache_gib": 8,
+          "host_cache_gib": 24,
+          "tile_gib": 2,
+          "device_headroom_gib": 2,
+          "host_headroom_gib": 16
+        },
+        "output_K": 2,
+        "compiled_execution_plans": true,
+        "live_memory_guards": true,
+        "output_D": 50,
+        "configuration_template": "workspace:results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled",
+        "batched_trials": true,
+        "analytic_ipd_chart": true,
+        "cycle_cap_updated_unix": 1792903654.6944048
+      }
+    },
+    {
+      "case_id": "Jz1_D100_K2",
+      "jz": 1.0,
+      "D": 100,
+      "K": 2,
+      "requested_rounds": 10,
+      "completed_channels": 20,
+      "completed_rounds": 10,
+      "complete": true,
+      "rounds": [
+        {
+          "round": 0,
+          "energy": -39.0,
+          "energy_density": -0.975,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/initial.json"
+        },
+        {
+          "round": 1,
+          "energy": -66.1278290286277,
+          "energy_density": -1.6531957257156926,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/002_backward/postcompression.json"
+        },
+        {
+          "round": 2,
+          "energy": -68.9311473872219,
+          "energy_density": -1.7232786846805475,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/004_backward/postcompression.json"
+        },
+        {
+          "round": 3,
+          "energy": -69.32133382140135,
+          "energy_density": -1.7330333455350337,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/006_backward/postcompression.json"
+        },
+        {
+          "round": 4,
+          "energy": -69.4711631236833,
+          "energy_density": -1.7367790780920824,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/008_backward/postcompression.json"
+        },
+        {
+          "round": 5,
+          "energy": -69.56145010685397,
+          "energy_density": -1.7390362526713492,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/010_backward/postcompression.json"
+        },
+        {
+          "round": 6,
+          "energy": -69.64769079062853,
+          "energy_density": -1.7411922697657132,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/012_backward/postcompression.json"
+        },
+        {
+          "round": 7,
+          "energy": -69.701276639516,
+          "energy_density": -1.7425319159878998,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/014_backward/postcompression.json"
+        },
+        {
+          "round": 8,
+          "energy": -69.73742762401531,
+          "energy_density": -1.7434356906003827,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/016_backward/postcompression.json"
+        },
+        {
+          "round": 9,
+          "energy": -69.77157035431946,
+          "energy_density": -1.7442892588579866,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/018_backward/postcompression.json"
+        },
+        {
+          "round": 10,
+          "energy": -69.7911346368728,
+          "energy_density": -1.74477836592182,
+          "source": "results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled/channels/020_backward/postcompression.json"
+        }
+      ],
+      "source_root": "workspace:results/cooling/xxz_Jz1/L40_D100_K2_ipd2_sequential_h2_coupled",
+      "compression_method": "ipd2_sequential_h2_coupled",
+      "method": {
+        "method": "ipd2_sequential_h2_coupled",
+        "h": 2,
+        "h_definition": "two sequential directional IPD rows",
+        "ipd_sweeps": 2,
+        "ipd_random_restarts": 0,
+        "intermediate_spatial_cap": "D",
+        "max_polar_passes": 200,
+        "plateau_relative": 1e-06,
+        "plateau_window": 5,
+        "target_tolerance": 1e-08,
+        "initialization": "IPD B, ordered full-space gates, and fixed local E",
+        "physical_source_case": "workspace:results/cooling/xxz_Jz1/L40_D100_K4",
+        "initial_state": "fresh original state; no K=4 trajectory reused",
+        "common_source": "workspace:results/compression/code/ipd2_sequential_coupled_gpu_20261025_v7_cycles200",
+        "source_snapshot": "workspace:results/cooling/xxz_Jz1/code/ipd2_sequential_gpu_20261025_v7_cycles200",
+        "figure": 6,
+        "pair_projection": "Hermitian retained subspace; SVD fallback for unresolved spectra",
+        "acceleration": "v6_fused_exact",
+        "optimization_objective_unchanged": true,
+        "memory_policy": {
+          "device_cache_gib": 8,
+          "host_cache_gib": 24,
+          "tile_gib": 2,
+          "device_headroom_gib": 2,
+          "host_headroom_gib": 16
+        },
+        "previous_campaign_case": "workspace:results/cooling/xxz_Jz1/L40_D100_K4_ipd2_sequential_h2_coupled",
+        "output_K": 2,
+        "compiled_execution_plans": true,
+        "live_memory_guards": true,
+        "batched_trials": true,
+        "analytic_ipd_chart": true,
+        "cycle_cap_updated_unix": 1792903654.7865937
+      }
+    }
+  ],
+  "ground_energy": {
+    "0.1": -51.889385586745725,
+    "0.5": -59.31992133075652,
+    "1.0": -70.1658931995728
+  },
+  "ground_state_validation": {
+    "1.0": {
+      "utc": "2026-10-18T00:14:50.467685+00:00",
+      "jz": 1.0,
+      "L": 40,
+      "ground_energy": -70.1658931995728,
+      "ground_energy_density": -1.7541473299893202,
+      "ground_variance": 7.830749382264912e-10,
+      "ground_converged": true,
+      "ground_state_bond": 128,
+      "ground_sweep_energies": [
+        -70.14356863623813,
+        -70.16587208668014,
+        -70.16589319589235,
+        -70.16589319956746,
+        -70.16589319957339
+      ],
+      "initial_energy": -39.0,
+      "mpo_norm_relative_error": 1.1324274851176597e-14,
+      "source_files_verified": 369,
+      "source_snapshot": "workspace:results/cooling/xxz_Jz1/code/baseline_plateau1e3_20261018",
+      "copied_from": "workspace:results/cooling/xxz_Jz0p5/code/L40_D200_K4/baseline_plateau1e3_20261014T220729Z"
+    }
+  },
+  "measurement": "Initial state and completed backward-channel endpoints after compression",
+  "reference": "Retained Heisenberg-picture MPO trajectories and independently validated DMRG baselines; no exact interacting trajectory"
+}

@@ -1,0 +1,815 @@
+{
+  "description": "Saved completed layers of larger-bond local disentangler runs; complete marks finished trajectories.",
+  "cases": [
+    {
+      "D": 64,
+      "K": 2,
+      "sweeps": 2,
+      "source_case": "local_D64_K2_s2",
+      "source_sha256": "d3eade845797d34a55337dc6fc6047965d9c9f86b73810b2c5efcd8f79ca46ae",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012199272105436088,
+          "hs_infidelity": 8.696187021473012e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.022375303039074135,
+          "hs_infidelity": 0.0001391433003268272
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.03592619639200002,
+          "hs_infidelity": 0.0002550787975300617
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.06330485373563613,
+          "hs_infidelity": 0.0007110810224831843
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.08523102794623634,
+          "hs_infidelity": 0.0018070775298204556
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.09761247004398216,
+          "hs_infidelity": 0.0036036992968350168
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.10254948781540082,
+          "hs_infidelity": 0.006360809877986262
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.1035157898518593,
+          "hs_infidelity": 0.01020079110991079
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.09803874841222562,
+          "hs_infidelity": 0.013852877854860557
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.08982444798571684,
+          "hs_infidelity": 0.016261520699240584
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.08109786392482078,
+          "hs_infidelity": 0.01755023523648369
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.07153378982848413,
+          "hs_infidelity": 0.01701841447990149
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.06055358247818737,
+          "hs_infidelity": 0.014049945436935718
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.05268841130346068,
+          "hs_infidelity": 0.011421209667865195
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.04440191793714687,
+          "hs_infidelity": 0.008405762623063251
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.03735951710496096,
+          "hs_infidelity": 0.006067510838371537
+        }
+      ]
+    },
+    {
+      "D": 64,
+      "K": 2,
+      "sweeps": 4,
+      "source_case": "local_D64_K2_s4",
+      "source_sha256": "b691051be427f1a23d75e41708d9fdc106f46acca2027e7805006ec3563e7bd0",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012200977333045355,
+          "hs_infidelity": 8.698556355146714e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.0211522956508779,
+          "hs_infidelity": 0.00013357737651265023
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.030335325360780027,
+          "hs_infidelity": 0.00019637918237402907
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.05088074280777539,
+          "hs_infidelity": 0.0004594055063520397
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.06838122675288337,
+          "hs_infidelity": 0.0011144364483695046
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.07870799172409149,
+          "hs_infidelity": 0.002286278400819519
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.08373084926298462,
+          "hs_infidelity": 0.004287515237018202
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.08536156638834201,
+          "hs_infidelity": 0.007353928204311577
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.08125878236601441,
+          "hs_infidelity": 0.010124475898954044
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.0751121992296423,
+          "hs_infidelity": 0.01203479669889107
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.06830661435835661,
+          "hs_infidelity": 0.013120072384387615
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.061047457955714535,
+          "hs_infidelity": 0.012986625887701608
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.05246774334139724,
+          "hs_infidelity": 0.011082613860860402
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.04644873949706689,
+          "hs_infidelity": 0.009362340735088459
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.03954306267268414,
+          "hs_infidelity": 0.007023455320950611
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.03348524673818119,
+          "hs_infidelity": 0.005132543927274136
+        }
+      ]
+    },
+    {
+      "D": 64,
+      "K": 2,
+      "sweeps": 8,
+      "source_case": "local_D64_K2_s8",
+      "source_sha256": "da767b83e40a1cfd1b78ff4040b8c6810633459c3b4b0ba40c01480700216a4a",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012200977333045137,
+          "hs_infidelity": 8.698556355113407e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.020626113792134033,
+          "hs_infidelity": 0.00013121104595303912
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.027870638700240143,
+          "hs_infidelity": 0.00017391343034667273
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.04538203497899021,
+          "hs_infidelity": 0.0003734841095404118
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.060623161170285544,
+          "hs_infidelity": 0.0008879459105045617
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.07026720562092126,
+          "hs_infidelity": 0.001858031759409795
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.07571467722290517,
+          "hs_infidelity": 0.0036419891692839323
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.07798450984747245,
+          "hs_infidelity": 0.006474020239652045
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.07457121526828092,
+          "hs_infidelity": 0.008941090964659781
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.06936554044334617,
+          "hs_infidelity": 0.010654732561931168
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.06353086330851368,
+          "hs_infidelity": 0.011713924127252029
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.05737497065278565,
+          "hs_infidelity": 0.011788618675503293
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.04993482766559872,
+          "hs_infidelity": 0.010293341177179505
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.04470086568864457,
+          "hs_infidelity": 0.008840626986462596
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.03799690525627701,
+          "hs_infidelity": 0.006588795306748052
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.032355642295222246,
+          "hs_infidelity": 0.00486003368184984
+        }
+      ]
+    },
+    {
+      "D": 64,
+      "K": 2,
+      "sweeps": 16,
+      "source_case": "local_D64_K2_s16",
+      "source_sha256": "630bb41471f5e5053a5ba8cb732f3057ef8d86cff80097ba55f8ccd907ce0923",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012200977333045137,
+          "hs_infidelity": 8.698556355113407e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.02052264591644374,
+          "hs_infidelity": 0.00013086428502662173
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.027491581185901323,
+          "hs_infidelity": 0.00017083031858322606
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.04361094086613693,
+          "hs_infidelity": 0.00034793324427917494
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.057935790804152225,
+          "hs_infidelity": 0.000825268664359724
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.06705832204891465,
+          "hs_infidelity": 0.0017247223050148586
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.07272097542705311,
+          "hs_infidelity": 0.003500787900321045
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.07525424169067046,
+          "hs_infidelity": 0.006249870937166557
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.07204756261362677,
+          "hs_infidelity": 0.008555237485080913
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.06725240301817026,
+          "hs_infidelity": 0.010172420170336705
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.061738292860755536,
+          "hs_infidelity": 0.011242353804385652
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.05601690118931978,
+          "hs_infidelity": 0.011345306140902456
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.048740677292496655,
+          "hs_infidelity": 0.00984997847951763
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.043705029568632675,
+          "hs_infidelity": 0.008541459937404072
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.03722674291380838,
+          "hs_infidelity": 0.006389025967708295
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.031700183068975984,
+          "hs_infidelity": 0.004731001487149222
+        }
+      ]
+    },
+    {
+      "D": 128,
+      "K": 2,
+      "sweeps": 2,
+      "source_case": "local_D128_K2_s2",
+      "source_sha256": "ff7a8496bf5a207cb3ef8395a61a16d1360fcedd0d839ed28d49a438ba0ae6a2",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012199272105436088,
+          "hs_infidelity": 8.696187021473012e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.02237614737423485,
+          "hs_infidelity": 0.00013915495799354805
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.03590367627752181,
+          "hs_infidelity": 0.00025508806169438625
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.06327013627858143,
+          "hs_infidelity": 0.0007099853984964266
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.08511160569156542,
+          "hs_infidelity": 0.0017918453183650707
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.0973379460606182,
+          "hs_infidelity": 0.0035354536106352308
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.10182509153837757,
+          "hs_infidelity": 0.006144595655583895
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.10221225142468776,
+          "hs_infidelity": 0.00958524791192239
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.09646041166298355,
+          "hs_infidelity": 0.012933145785736566
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.08803577245265554,
+          "hs_infidelity": 0.015162584622156694
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.07893174663670838,
+          "hs_infidelity": 0.0162587296240031
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.06853012209305238,
+          "hs_infidelity": 0.015233440228248574
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.05700631037642555,
+          "hs_infidelity": 0.012048226882045099
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.048054411966256746,
+          "hs_infidelity": 0.009039079346275458
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.040043801440239,
+          "hs_infidelity": 0.006407556908614387
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.033348976670414074,
+          "hs_infidelity": 0.004469771744671558
+        }
+      ]
+    },
+    {
+      "D": 128,
+      "K": 2,
+      "sweeps": 4,
+      "source_case": "local_D128_K2_s4",
+      "source_sha256": "14861a76c2a42c866a1e8283771964a3ce2c53cd89054198792bacb451942502",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012200977333045355,
+          "hs_infidelity": 8.698556355146714e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.0211394008980339,
+          "hs_infidelity": 0.00013346583563411674
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.030249498939479695,
+          "hs_infidelity": 0.00019559108783184787
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.05083448516186846,
+          "hs_infidelity": 0.00045740009513339785
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.06830522819054707,
+          "hs_infidelity": 0.0010909297181483923
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.0784180770023758,
+          "hs_infidelity": 0.002187247817174609
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.08266588931782506,
+          "hs_infidelity": 0.003933270337392991
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.08320389536782068,
+          "hs_infidelity": 0.0063571698923621245
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.07879591159269311,
+          "hs_infidelity": 0.00877628874144587
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.07228525867179934,
+          "hs_infidelity": 0.010476462145404875
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.06494753698320624,
+          "hs_infidelity": 0.011282338530871128
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.05655015607378051,
+          "hs_infidelity": 0.010587485901238702
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.04731032974731082,
+          "hs_infidelity": 0.008454161274287997
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.04054088114960243,
+          "hs_infidelity": 0.006629769795192253
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.033853726129056586,
+          "hs_infidelity": 0.004753034131621758
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.02815224944919277,
+          "hs_infidelity": 0.0033346602913365553
+        }
+      ]
+    },
+    {
+      "D": 128,
+      "K": 2,
+      "sweeps": 8,
+      "source_case": "local_D128_K2_s8",
+      "source_sha256": "85cad5a18a06fedc5c91fa5f75edb113e1c61e8d7c92bfc1641afe5b697fbdc4",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012200977333045137,
+          "hs_infidelity": 8.698556355113407e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.020581167569501242,
+          "hs_infidelity": 0.00013090249976999146
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.027897929129789632,
+          "hs_infidelity": 0.00017382552042177757
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.045708333779710134,
+          "hs_infidelity": 0.0003745284744867128
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.06102155649186189,
+          "hs_infidelity": 0.0008611024257244582
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.07032660407448693,
+          "hs_infidelity": 0.0017461306570955015
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.0745419740908741,
+          "hs_infidelity": 0.003202136667002642
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.07541060295236035,
+          "hs_infidelity": 0.005285346205271435
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.0717117204866612,
+          "hs_infidelity": 0.007407764278433926
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.0661014576902513,
+          "hs_infidelity": 0.00895893276431603
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.059582318437785164,
+          "hs_infidelity": 0.009695388470628452
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.05206908532718624,
+          "hs_infidelity": 0.009186791715588671
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.043823482312294305,
+          "hs_infidelity": 0.0074130033448149835
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.03767966506681021,
+          "hs_infidelity": 0.005848009157305656
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.031574394140235044,
+          "hs_infidelity": 0.004218794215194666
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.026310190420625462,
+          "hs_infidelity": 0.002984229672495786
+        }
+      ]
+    },
+    {
+      "D": 128,
+      "K": 2,
+      "sweeps": 16,
+      "source_case": "local_D128_K2_s16",
+      "source_sha256": "e2b017682d487ea01af6dd83f80464ae8ea57e36b2612f1709b577d6ef6fbe14",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012200977333045137,
+          "hs_infidelity": 8.698556355113407e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.020539856925715007,
+          "hs_infidelity": 0.00013075300886467023
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.027515749006704143,
+          "hs_infidelity": 0.00017107285445971954
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.044055517497820995,
+          "hs_infidelity": 0.0003513184457188956
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.058626476786543175,
+          "hs_infidelity": 0.0007970155026543191
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.06750912783321635,
+          "hs_infidelity": 0.0016158409818849417
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.07173163398667895,
+          "hs_infidelity": 0.0029748894880538
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.0727130602949062,
+          "hs_infidelity": 0.0049683669446313194
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.06921611716854867,
+          "hs_infidelity": 0.007000549226428121
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.06392646946937555,
+          "hs_infidelity": 0.008496457821275283
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.05767269328132514,
+          "hs_infidelity": 0.009172725414302585
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.05048384001239456,
+          "hs_infidelity": 0.00869324907564406
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.04255914862161851,
+          "hs_infidelity": 0.007026447165329297
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.03671315315772804,
+          "hs_infidelity": 0.0055814856505603805
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.03070212268316186,
+          "hs_infidelity": 0.0040166327369602906
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.025646045685876428,
+          "hs_infidelity": 0.002864691548290166
+        }
+      ]
+    },
+    {
+      "D": 32,
+      "K": 2,
+      "sweeps": 16,
+      "source_case": "local_D32_K2_s16",
+      "source_sha256": "82d95accf3681e9f222e813e38279bb44d718e10d1a639759da4e9bd4c7ed722",
+      "complete": true,
+      "rows": [
+        {
+          "layer": 1,
+          "trace_distance": 0.012200977333045137,
+          "hs_infidelity": 8.698556355113407e-05
+        },
+        {
+          "layer": 2,
+          "trace_distance": 0.020445177251021567,
+          "hs_infidelity": 0.00012999501897559274
+        },
+        {
+          "layer": 3,
+          "trace_distance": 0.027420361753164566,
+          "hs_infidelity": 0.00016967520642285905
+        },
+        {
+          "layer": 4,
+          "trace_distance": 0.04349396440630865,
+          "hs_infidelity": 0.0003545235499134991
+        },
+        {
+          "layer": 5,
+          "trace_distance": 0.05865643707222648,
+          "hs_infidelity": 0.0009122523306880348
+        },
+        {
+          "layer": 6,
+          "trace_distance": 0.06952447303836344,
+          "hs_infidelity": 0.0021191198611304474
+        },
+        {
+          "layer": 7,
+          "trace_distance": 0.07863977759946175,
+          "hs_infidelity": 0.005043415114715177
+        },
+        {
+          "layer": 8,
+          "trace_distance": 0.08232622775280347,
+          "hs_infidelity": 0.0086016049340355
+        },
+        {
+          "layer": 9,
+          "trace_distance": 0.07975906789197708,
+          "hs_infidelity": 0.011686606608612982
+        },
+        {
+          "layer": 10,
+          "trace_distance": 0.07452657489748281,
+          "hs_infidelity": 0.013775727137751992
+        },
+        {
+          "layer": 11,
+          "trace_distance": 0.06988652422279365,
+          "hs_infidelity": 0.015428039511081737
+        },
+        {
+          "layer": 12,
+          "trace_distance": 0.06495961239122713,
+          "hs_infidelity": 0.016577007621738082
+        },
+        {
+          "layer": 13,
+          "trace_distance": 0.05854009471854865,
+          "hs_infidelity": 0.015237030278507757
+        },
+        {
+          "layer": 14,
+          "trace_distance": 0.053906152707220115,
+          "hs_infidelity": 0.01349014947065097
+        },
+        {
+          "layer": 15,
+          "trace_distance": 0.046841833732985366,
+          "hs_infidelity": 0.010621259200753297
+        },
+        {
+          "layer": 16,
+          "trace_distance": 0.039712574823744316,
+          "hs_infidelity": 0.007802611399811532
+        }
+      ]
+    }
+  ]
+}

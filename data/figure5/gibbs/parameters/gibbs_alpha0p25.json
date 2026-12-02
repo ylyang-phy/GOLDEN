@@ -1,0 +1,118 @@
+{
+  "case_id": "gibbs_alpha0p25",
+  "figure": 8,
+  "engine": "gibbs",
+  "kind": "gibbs",
+  "settings": {
+    "D": 100,
+    "K": 4,
+    "auxiliary_coupling": true,
+    "bath_compression": "polar",
+    "bath_layout": "parallel",
+    "checkpoint_stride": 10,
+    "collisions": 160,
+    "control_local_tolerance": 1e-10,
+    "device": "cuda",
+    "evolution_method": "gauge_tebd",
+    "infinite_temperature_control_collisions": 1,
+    "integrator": "exact_local",
+    "model": {
+      "J": 1.0,
+      "L": 40,
+      "alpha": 0.25,
+      "beta": 1.0,
+      "dt": 0.025,
+      "hx": 1.05,
+      "hz": 0.5,
+      "omega_max": 8.0,
+      "quadrature": 48,
+      "sigma": 0.6666666666666666,
+      "t_max": 2.0
+    },
+    "polar_cycles": 100,
+    "reference": {
+      "local_tolerance": 0.0001,
+      "variants": [
+        {
+          "D": 64,
+          "beta_step": 0.05
+        },
+        {
+          "D": 64,
+          "beta_step": 0.025
+        },
+        {
+          "D": 100,
+          "beta_step": 0.025
+        }
+      ]
+    },
+    "seeds": [
+      2718
+    ],
+    "uncoupled_control_collisions": 1,
+    "workspace_gib": 56
+  },
+  "completed_rounds": 160,
+  "original_requested_rounds": 160,
+  "history": {
+    "created_utc": "2026-10-18T00:03:20.895547+00:00",
+    "original_root": "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80",
+    "previous_root": "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds40",
+    "new_root": "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80_restart40",
+    "retained_rounds": 40,
+    "next_round": 41,
+    "total_rounds": 80,
+    "seed": 2718,
+    "full_frequency_and_pauli_sequence_equal": true,
+    "schedule_sha256": "150a8643cd5a3dac0e1f9e214f5cfa03b34b1f9bd021841cd291c939a2e66646",
+    "original_files_sha256": {
+      "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds40/seed_2718/checkpoint.pt": "5aaf8ad3e88a475b5e9079cb50ce46a41053c9705b3c382ed1d1f6bc0f8f9f8d",
+      "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80/seed_2718/checkpoint.pt": "8807b6e4505f64d7909328796290eb52aa05b8685c201c94d34bbedba6d9e913",
+      "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds40/settings.json": "71f59aaca5a3b8499ba4fdb47a7d90be9df016ef3e64cf56e7eef943da09de5e",
+      "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80/settings.json": "103760e77586eba5e967109f2a15fefcd564596d057374a6f717a90392024110"
+    },
+    "checkpoint_cores_bitwise_equal": true,
+    "frozen_source_files_verified": 346,
+    "source_snapshot": "workspace:results/gibbs_sampling/code/ising_L40_D100_K4_beta1_alpha0p25_rounds80/baseline_plateau1e3_20261014T220729Z",
+    "companion_unitaries": true,
+    "polar_cycles": 100,
+    "plateau_relative_tolerance": 0.001,
+    "plateau_window_cycles": 5,
+    "plot_marker": "^",
+    "plot_start_round": 40,
+    "next_draw_site0": {
+      "site": 0,
+      "pauli": 0,
+      "omega": 5.371345945064431
+    },
+    "extension": {
+      "utc": "2026-10-23T17:11:52.752562+00:00",
+      "old_root": "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80_restart40",
+      "new_root": "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds160_restart40",
+      "source_snapshot": "workspace:results/gibbs_sampling/code/ising_L40_D100_K4_beta1_alpha0p25_rounds80/baseline_plateau1e3_20261014T220729Z",
+      "retained_rounds": 80,
+      "next_round": 81,
+      "total_rounds": 160,
+      "seed": 2718,
+      "checkpoint_cores_bitwise_equal": true,
+      "schedule_prefix_unchanged": true,
+      "copied_observations_bitwise_equal": true,
+      "old_files_unchanged": {
+        "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80_restart40/settings.json": "103760e77586eba5e967109f2a15fefcd564596d057374a6f717a90392024110",
+        "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80_restart40/seed_2718/checkpoint.pt": "7d7f15c859563b7647ece04ad000df59f914e762bb1c61d39935f6143fafc974",
+        "workspace:results/gibbs_sampling/ising_L40_D100_K4_beta1_alpha0p25_rounds80_restart40/seed_2718/schedule.json": "e2db5946db559d0e0cfb37e656c69d1a4b42316bc8f7ca190b5b9ed4b56d67be"
+      },
+      "source_files_verified": 346,
+      "source_changes": "None; exact frozen numerical implementation reused",
+      "companion_unitaries": true,
+      "polar_cycles": 100,
+      "plateau_relative_tolerance": 0.001,
+      "plateau_window": 5,
+      "acceleration": "spectator QR, gesvd, cached polar gates, absorbed embeddings, reused ALS environments, final stationarity"
+    }
+  },
+  "companions": "all rounds",
+  "compression_plateau_relative": 0.001,
+  "compression_plateau_window": 5
+}

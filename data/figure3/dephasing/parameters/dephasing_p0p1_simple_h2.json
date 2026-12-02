@@ -1,0 +1,47 @@
+{
+  "case_id": "dephasing_p0p1_simple_h2",
+  "figure": 4,
+  "engine": "dephasing",
+  "kind": "dephasing",
+  "settings": {
+    "parameters": {
+      "L": 8,
+      "D": 16,
+      "K": 2,
+      "dt": 0.2,
+      "jxy": 0.5,
+      "jz": 0.7,
+      "hz": 0.0,
+      "p": 0.1,
+      "dephasing": 0.0,
+      "seed": 8241,
+      "initial": "neel",
+      "model": "dephasing_xxz"
+    },
+    "method": "simple_h2",
+    "steps": 20,
+    "cycles": 200,
+    "device": "cuda",
+    "threads": 2,
+    "cuda_memory_fraction": 0.14,
+    "workspace_gib": 4.0,
+    "initialization": "local SVD plus identity sequential U",
+    "h": 2,
+    "mpu_layout": "sequential",
+    "compression_plateau_relative": 1e-06,
+    "compression_plateau_window": 5,
+    "local_sweeps": 0,
+    "source_snapshot": "workspace:results/noisy_circuits/dephasing_xxz_L8/code/v2_simple_h2",
+    "exact_reference": "same discrete dynamics; never fed to compression",
+    "fresh_initial_state": true,
+    "comparison": "Same sequential h2 coupled-polar ansatz and optimizer as ipd2_h2; conventional initialization",
+    "device_history": [
+      {
+        "device": "cpu",
+        "completed_layers": 2,
+        "checkpoint_sha256": "69a4660eabc0ad5e1c92d3b174387bd474bf37f46f9d41f764ebf10328babc8b",
+        "record": "workspace:results/operations/dephasing_grid_20261027/simple_h2_gpu/p0.1_simple_h2"
+      }
+    ]
+  }
+}

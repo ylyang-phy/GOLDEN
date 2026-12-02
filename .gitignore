@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.numba_cache/
+.matplotlib/
+outputs/
+*.pt
+*.log
+.DS_Store

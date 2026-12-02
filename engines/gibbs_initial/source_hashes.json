@@ -1,0 +1,8 @@
+{
+  "task1/cached_brickwall_pass.py": "f9f2f501ba949e25d429647653a8bd687fb850b030f90f00b547f75252ff6fce",
+  "task1/run_gibbs_bath_l40.py": "09e5c08a9010d9cc6ce50182b15d7bd7a6ab596612cd3ae1cc90a857dea996fc",
+  "task1/gibbs_bath_lpdo.py": "61cb6115d28b70549a6bb8050634b09404ccbdecd9866f498960058faec610dd",
+  "code_clean/lpdo/isometry_alternating_polar.py": "378f5445e29242c5c61963e24be984e64a8f0f734ace12a8cf669f786adae671",
+  "code_clean/lpdo/global_mpu_variational_als.py": "0baacdeb40d70109490808d7f1e0430517249cd29df8a56f6cea28da8a5f7e60",
+  "code_clean/lpdo/mpu_compression.py": "467fd7bbf8bd32175194dcf259323e8ea556fe6c4af9919f844815dafbb0ebf8"
+}

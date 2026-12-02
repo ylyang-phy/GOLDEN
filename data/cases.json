@@ -1,0 +1,191 @@
+[
+  {
+    "case_id": "random_global",
+    "group": "random_circuits",
+    "engine": "random_simple_h1",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_global.json"
+  },
+  {
+    "case_id": "random_global_depth4",
+    "group": "random_circuits",
+    "engine": "random_simple_h2",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_global_depth4.json"
+  },
+  {
+    "case_id": "random_lc",
+    "group": "random_circuits",
+    "engine": "random_svd",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_lc.json"
+  },
+  {
+    "case_id": "random_ipd_fig32",
+    "group": "random_circuits",
+    "engine": "random_local",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_ipd_fig32.json"
+  },
+  {
+    "case_id": "random_ipd_fig34",
+    "group": "random_circuits",
+    "engine": "random_local",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_ipd_fig34.json"
+  },
+  {
+    "case_id": "random_ipd_fig38",
+    "group": "random_circuits",
+    "engine": "random_local",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_ipd_fig38.json"
+  },
+  {
+    "case_id": "random_global_sequential_coupled_ipd1",
+    "group": "random_circuits",
+    "engine": "random_coupled",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_global_sequential_coupled_ipd1.json"
+  },
+  {
+    "case_id": "random_global_sequential_coupled_ipd2",
+    "group": "random_circuits",
+    "engine": "random_coupled",
+    "kind": "random_circuits",
+    "config": "data/figure3/random_circuits/parameters/random_global_sequential_coupled_ipd2.json"
+  },
+  {
+    "case_id": "dephasing_p0p05_simple_h1",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p05_simple_h1.json"
+  },
+  {
+    "case_id": "dephasing_p0p05_simple_h2",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p05_simple_h2.json"
+  },
+  {
+    "case_id": "dephasing_p0p05_ipd2_h2",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p05_ipd2_h2.json"
+  },
+  {
+    "case_id": "dephasing_p0p05_local8",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p05_local8.json"
+  },
+  {
+    "case_id": "dephasing_p0p1_simple_h1",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p1_simple_h1.json"
+  },
+  {
+    "case_id": "dephasing_p0p1_simple_h2",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p1_simple_h2.json"
+  },
+  {
+    "case_id": "dephasing_p0p1_ipd2_h2",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p1_ipd2_h2.json"
+  },
+  {
+    "case_id": "dephasing_p0p1_local8",
+    "group": "dephasing",
+    "engine": "dephasing",
+    "kind": "dephasing",
+    "config": "data/figure3/dephasing/parameters/dephasing_p0p1_local8.json"
+  },
+  {
+    "case_id": "free_fermion_D50_K2",
+    "group": "free_fermion",
+    "engine": "cooling",
+    "kind": "cooling",
+    "config": "data/figure4/free_fermion/parameters/free_fermion_D50_K2.json"
+  },
+  {
+    "case_id": "free_fermion_D100_K2",
+    "group": "free_fermion",
+    "engine": "cooling",
+    "kind": "cooling",
+    "config": "data/figure4/free_fermion/parameters/free_fermion_D100_K2.json"
+  },
+  {
+    "case_id": "free_fermion_MPO50",
+    "group": "free_fermion",
+    "engine": "density_mpo",
+    "kind": "density_mpo",
+    "config": "data/figure4/free_fermion/parameters/free_fermion_MPO50.json"
+  },
+  {
+    "case_id": "free_fermion_MPO100",
+    "group": "free_fermion",
+    "engine": "density_mpo",
+    "kind": "density_mpo",
+    "config": "data/figure4/free_fermion/parameters/free_fermion_MPO100.json"
+  },
+  {
+    "case_id": "interacting_Jz0p1_D50_K2",
+    "group": "interacting",
+    "engine": "interacting",
+    "kind": "interacting",
+    "config": "data/figure4/interacting/parameters/interacting_Jz0p1_D50_K2.json"
+  },
+  {
+    "case_id": "interacting_Jz0p1_D100_K2",
+    "group": "interacting",
+    "engine": "interacting",
+    "kind": "interacting",
+    "config": "data/figure4/interacting/parameters/interacting_Jz0p1_D100_K2.json"
+  },
+  {
+    "case_id": "interacting_Jz1p0_D50_K2",
+    "group": "interacting",
+    "engine": "interacting",
+    "kind": "interacting",
+    "config": "data/figure4/interacting/parameters/interacting_Jz1p0_D50_K2.json"
+  },
+  {
+    "case_id": "interacting_Jz1p0_D100_K2",
+    "group": "interacting",
+    "engine": "interacting",
+    "kind": "interacting",
+    "config": "data/figure4/interacting/parameters/interacting_Jz1p0_D100_K2.json"
+  },
+  {
+    "case_id": "gibbs_alpha0p5",
+    "group": "gibbs",
+    "engine": "gibbs",
+    "kind": "gibbs",
+    "config": "data/figure5/gibbs/parameters/gibbs_alpha0p5.json"
+  },
+  {
+    "case_id": "gibbs_alpha1p0",
+    "group": "gibbs",
+    "engine": "gibbs",
+    "kind": "gibbs",
+    "config": "data/figure5/gibbs/parameters/gibbs_alpha1p0.json"
+  },
+  {
+    "case_id": "gibbs_alpha0p25",
+    "group": "gibbs",
+    "engine": "gibbs",
+    "kind": "gibbs",
+    "config": "data/figure5/gibbs/parameters/gibbs_alpha0p25.json"
+  }
+]

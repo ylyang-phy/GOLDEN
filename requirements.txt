@@ -1,0 +1,11 @@
+# Validated with Python 3.12. Install the appropriate PyTorch CPU/CUDA build.
+numpy==2.4.4
+scipy==1.17.1
+torch==2.11.0
+quimb==1.13.0
+opt_einsum==3.4.0
+matplotlib==3.10.8
+threadpoolctl==3.6.0
+psutil==7.2.2
+pymupdf==2.1
+pikepdf==10.18.2

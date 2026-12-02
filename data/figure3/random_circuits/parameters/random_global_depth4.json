@@ -1,0 +1,39 @@
+{
+  "case_id": "random_global_depth4",
+  "figure": 3,
+  "engine": "random_simple_h2",
+  "kind": "random_circuits",
+  "settings": {
+    "L": 8,
+    "D": 32,
+    "K": 2,
+    "p": 0.05,
+    "seed": 20261019,
+    "layers": 16,
+    "method": "global_depth4",
+    "h": 2,
+    "sweeps": 0,
+    "max_cycles": 100,
+    "plateau_relative": 1e-06,
+    "plateau_window": 5,
+    "tolerance": 1e-08,
+    "workspace_gib": 56.0,
+    "ipd_cg_maxiter": 500,
+    "ipd_cg_gtol": 1e-05,
+    "ipd_svd_cutoff": 1e-06,
+    "ipd_plateau_relative": 0.0001,
+    "device": "cpu",
+    "threads": 10,
+    "cycle_cap_schedule": [
+      {
+        "from_layer": 1,
+        "cycles": 100
+      },
+      {
+        "from_layer": 3,
+        "cycles": 50
+      }
+    ],
+    "max_auxiliary_bond": 4096
+  }
+}

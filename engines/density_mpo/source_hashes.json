@@ -1,0 +1,14 @@
+{
+  "task1/density_mpo.py": "375e1c6fc9664801dbffb3b1ed346679013b63633be10a199a8cdd0beb95ed75",
+  "task1/jw_ancilla_gauge.py": "f2858029221cf83e179b613a589778d7304dbcd7b25228022149023e1eaa2715",
+  "task1/report_density_mpo.py": "e5acf5d6cbcd468f5992de15ac38d8558c42069d56c078bf5eef821bdda15782",
+  "task1/jw_mpu_compression.py": "25cd6e2923808bca760494e1c43f3374cf8161b8468570a03902ff5bc33d3b0f",
+  "task1/run_fermionic_density_mpo.py": "9dbdf219f448ed7019fbbaa4995f537090a1a68b6d3d98fed267d0e9db2b3646",
+  "task1/run_fermionic_bulk_jw.py": "f1c660ae8302b35637caf550ec05b0e24f0ce930b94a35554762c42f48354711",
+  "task1/report_fermionic_bulk.py": "d19423b1d020fc3a48f35ea74fe59de9c4e6383be7e53b784e5c8fa48a14dc32",
+  "code_clean/lpdo/isometry_alternating_polar.py": "378f5445e29242c5c61963e24be984e64a8f0f734ace12a8cf669f786adae671",
+  "code_clean/lpdo/global_mpu_variational_als.py": "0baacdeb40d70109490808d7f1e0430517249cd29df8a56f6cea28da8a5f7e60",
+  "code_clean/lpdo/mpu_compression.py": "467fd7bbf8bd32175194dcf259323e8ea556fe6c4af9919f844815dafbb0ebf8",
+  "code_clean/lpdo/run_global_mpu_xx_cooling.py": "f783891ec1b549248fbf0c95e85f6acb401b1700fbaf065a44e4067c71da207d",
+  "code_clean/lpdo/portable.py": "5983c0734ca6f19753ce0b536d78dc72acc94171cd1b09f1fe7984f27a5649ba"
+}
